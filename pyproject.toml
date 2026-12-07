@@ -6,7 +6,7 @@ readme = "README.md"
 authors = [
     { name = "hsharma-25", email = "harsh.sharma25090925@gmail.com" }
 ]
-requires-python = ">=3.15"
+requires-python = ">=3.11"
 dependencies = [
     "aiosqlite>=0.22.1",
     "fastmcp>=4.2.7",
